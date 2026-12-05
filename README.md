@@ -215,10 +215,10 @@ Membuat program kasir kantin sederhana menggunakan JavaScript dan Node.js untuk 
 ### Struktur Folder
 ```text
 materi-07/
-â”œâ”€â”€ src/
-â”‚   â””â”€â”€ kasir.js
-â””â”€â”€ bukti/
-    â””â”€â”€ output.txt
++-- src/
+|   +-- kasir.js
++-- bukti/
+    +-- output.txt
 ```
 
 ### Cara Menjalankan
@@ -261,10 +261,10 @@ Membuat program konsol menggunakan JavaScript untuk mengelola kuota tiket dua se
 ### Struktur Folder
 ```text
 materi-08/
-â”œâ”€â”€ src/
-â”‚   â””â”€â”€ tiket.js
-â””â”€â”€ bukti/
-    â””â”€â”€ output.txt
++-- src/
+|   +-- tiket.js
++-- bukti/
+    +-- output.txt
 ```
 
 ### Cara Menjalankan
@@ -308,10 +308,10 @@ Membuat program konsol menggunakan JavaScript untuk mengelola peminjaman dan pen
 ### Struktur Folder
 ```text
 materi-09/
-â”œâ”€â”€ src/
-â”‚   â””â”€â”€ perpustakaan.js
-â””â”€â”€ bukti/
-    â””â”€â”€ output.txt
++-- src/
+|   +-- perpustakaan.js
++-- bukti/
+    +-- output.txt
 ```
 
 ### Cara Menjalankan
@@ -351,11 +351,11 @@ Program pencarian data pengguna berdasarkan ID menggunakan konsep asynchronous J
 ### Struktur Folder
 ```text
 materi-10/
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ pengguna.js
-â”‚   â””â”€â”€ mock-fetch.js
-â””â”€â”€ bukti/
-    â””â”€â”€ output.txt
++-- src/
+|   +-- pengguna.js
+|   +-- mock-fetch.js
++-- bukti/
+    +-- output.txt
 ```
 
 ### Cara Menjalankan
@@ -406,11 +406,11 @@ Membuat halaman checklist interaktif untuk mencatat, menandai, dan menghapus daf
 ### Struktur Folder
 ```text
 materi-11/
-â”œâ”€â”€ index.html
-â”œâ”€â”€ script.js
-â”œâ”€â”€ style.css
-â””â”€â”€ bukti/
-    â””â”€â”€ tampilan.png
++-- index.html
++-- script.js
++-- style.css
++-- bukti/
+    +-- tampilan.png
 ```
 
 ### Cara Menjalankan
@@ -449,20 +449,20 @@ Membuat aplikasi panel sesi belajar menggunakan React dan Vite. Aplikasi menampi
 ### Struktur Folder
 ```text
 materi-12/
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â”œâ”€â”€ Greeting.jsx
-â”‚   â”‚   â”œâ”€â”€ MentorCard.jsx
-â”‚   â”‚   â”œâ”€â”€ CustomButton.jsx
-â”‚   â”‚   â””â”€â”€ SessionTimer.jsx
-â”‚   â”œâ”€â”€ App.jsx
-â”‚   â”œâ”€â”€ App.css
-â”‚   â”œâ”€â”€ index.css
-â”‚   â””â”€â”€ main.jsx
-â”œâ”€â”€ bukti/
-â”‚   â””â”€â”€ tampilan.png
-â”œâ”€â”€ package.json
-â””â”€â”€ package-lock.json
++-- src/
+|   +-- components/
+|   |   +-- Greeting.jsx
+|   |   +-- MentorCard.jsx
+|   |   +-- CustomButton.jsx
+|   |   +-- SessionTimer.jsx
+|   +-- App.jsx
+|   +-- App.css
+|   +-- index.css
+|   +-- main.jsx
++-- bukti/
+|   +-- tampilan.png
++-- package.json
++-- package-lock.json
 ```
 
 ### Cara Menjalankan
@@ -505,18 +505,18 @@ Membuat aplikasi pengelola tugas belajar menggunakan React dan Vite. Aplikasi me
 ### Struktur Folder
 ```text
 materi-13/
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â””â”€â”€ TaskRow.jsx
-â”‚   â”œâ”€â”€ App.jsx
-â”‚   â”œâ”€â”€ App.css
-â”‚   â”œâ”€â”€ index.css
-â”‚   â””â”€â”€ main.jsx
-â”œâ”€â”€ bukti/
-â”‚   â””â”€â”€ tampilan.png
-â”œâ”€â”€ index.html
-â”œâ”€â”€ package.json
-â””â”€â”€ package-lock.json
++-- src/
+|   +-- components/
+|   |   +-- TaskRow.jsx
+|   +-- App.jsx
+|   +-- App.css
+|   +-- index.css
+|   +-- main.jsx
++-- bukti/
+|   +-- tampilan.png
++-- index.html
++-- package.json
++-- package-lock.json
 ```
 
 ### Cara Menjalankan
