@@ -1,0 +1,84 @@
+=== UJI ID 1 ===
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+ID yang diminta: 1
+Mengirim request ke: https://api.example.com/users/1
+Berhasil: Promise berhasil dijalankan.
+Gagal: Promise gagal dijalankan.
+Pengguna berhasil ditemukan!
+Nama  : Leanne Graham
+Email : Sincere@april.biz
+Proses pencarian selesai.
+Demo Promise selesai.
+Demo Promise selesai.
+3. Callback dijalankan setelah 1 detik
+
+=== UJI ID 9999 ===
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+ID yang diminta: 9999
+Mengirim request ke: https://api.example.com/users/9999
+Berhasil: Promise berhasil dijalankan.
+Pengguna tidak ditemukan (404).
+Proses pencarian selesai.
+Gagal: Promise gagal dijalankan.
+Demo Promise selesai.
+Demo Promise selesai.
+3. Callback dijalankan setelah 1 detik
+
+=== UJI INPUT ABC ===
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+ID yang diminta: NaN
+Input tidak valid. ID harus berupa integer positif.
+Proses pencarian selesai.
+Berhasil: Promise berhasil dijalankan.
+Gagal: Promise gagal dijalankan.
+Demo Promise selesai.
+Demo Promise selesai.
+3. Callback dijalankan setelah 1 detik
+
+=== UJI GANGGUAN JARINGAN ===
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+ID yang diminta: 1
+Mengirim request ke: https://api.example.com/network-error
+Berhasil: Promise berhasil dijalankan.
+Terjadi gangguan request: Simulasi gangguan jaringan.
+Proses pencarian selesai.
+Gagal: Promise gagal dijalankan.
+Demo Promise selesai.
+Demo Promise selesai.
+3. Callback dijalankan setelah 1 detik

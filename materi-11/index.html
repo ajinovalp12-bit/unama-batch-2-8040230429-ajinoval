@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist Persiapan Workshop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <p class="label">WORKSHOP PLANNER</p>
+            <h1>Checklist Persiapan Workshop</h1>
+            <p class="subtitle">
+                Catat dan pantau semua kebutuhan sebelum workshop dimulai.
+            </p>
+        </header>
+
+        <section class="card">
+            <h2>Tambah Persiapan</h2>
+
+            <form id="form-checklist">
+                <label for="input-item">Nama persiapan</label>
+
+                <div class="form-group">
+                    <input
+                        type="text"
+                        id="input-item"
+                        placeholder="Contoh: Siapkan laptop"
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="tombol-tambah">
+                        Tambah
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="list-header">
+                <h2>Daftar Persiapan</h2>
+                <span id="jumlah-aktif">0 item aktif</span>
+            </div>
+
+            <p id="pesan-kosong">
+                Belum ada persiapan. Tambahkan item pertamamu!
+            </p>
+
+            <ul id="daftar-checklist"></ul>
+        </section>
+
+        <footer>
+            Checklist Persiapan Workshop
+        </footer>
+    </main>
+</body>
+</html>

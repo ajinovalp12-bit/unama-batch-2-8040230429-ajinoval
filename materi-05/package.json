@@ -1,0 +1,12 @@
+{
+  "name": "materi-05",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+/* Token warna khusus Materi 06 */
+@theme {
+    --color-brand: #4f46e5;
+    --color-brand-light: #e0e7ff;
+    --color-surface: #ffffff;
+    --color-ink: #1e293b;
+}
+
+/* Dark mode berbasis class */
+@custom-variant dark (&:where(.dark, .dark *));
+

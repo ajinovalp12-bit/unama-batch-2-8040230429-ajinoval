@@ -1,0 +1,195 @@
+
+/* Pengaturan dasar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    background-color: #f3f4f6;
+    line-height: 1.6;
+}
+
+.container {
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    background-color: #172554;
+    color: white;
+    padding: 40px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.subtitle {
+    margin: 0;
+    color: #93c5fd;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.header h1 {
+    margin: 8px 0 0;
+    font-size: 2.5rem;
+}
+
+.header-description {
+    max-width: 350px;
+    margin: 0;
+    color: #dbeafe;
+}
+
+/* Bagian galeri */
+.gallery-section {
+    padding: 40px 0;
+}
+
+.gallery-section h2 {
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+}
+
+.section-description {
+    margin-top: 0;
+    margin-bottom: 28px;
+    color: #6b7280;
+}
+
+/* Grid galeri */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+/* Kartu proyek */
+.project-card {
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fade-in 0.7s ease both;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.category {
+    margin: 0 0 8px;
+    color: #2563eb;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.card-content h3 {
+    margin: 0 0 16px;
+    font-size: 1.1rem;
+}
+
+/* Garis aksen dengan pseudo-element */
+.card-content h3::after {
+    display: block;
+    width: 40px;
+    height: 3px;
+    margin-top: 8px;
+    background-color: #2563eb;
+    content: "";
+}
+
+/* Tautan detail */
+.card-content a {
+    display: inline-block;
+    padding: 9px 16px;
+    color: white;
+    background-color: #2563eb;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.card-content a:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Fokus keyboard */
+.card-content a:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+/* Animasi masuk */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    color: #6b7280;
+    text-align: center;
+}
+
+/* Tablet: dua kolom mulai 640px */
+@media (min-width: 640px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: tiga kolom mulai 1024px */
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Penyesuaian layar kecil */
+@media (max-width: 639px) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+}

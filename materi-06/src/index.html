@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Kelas | UNAMA Batch 2</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-800 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
+
+    <main class="mx-auto flex min-h-screen max-w-3xl items-center justify-center px-5 py-12">
+
+        <section class="w-full rounded-2xl border border-slate-200 bg-surface p-6 shadow-xl sm:p-10 dark:border-slate-700 dark:bg-slate-900">
+
+            <div class="mb-8 flex items-center justify-between gap-4">
+                <div>
+                    <p class="mb-2 text-sm font-bold uppercase tracking-widest text-brand">
+                        UNAMA Batch 2
+                    </p>
+                    <h1 class="text-2xl font-bold text-ink sm:text-3xl dark:text-white">
+                        Form Pendaftaran Kelas
+                    </h1>
+                    <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">
+                        Lengkapi data berikut untuk mendaftar kelas pilihanmu.
+                    </p>
+                </div>
+
+                <button
+                    type="button"
+                    id="theme-toggle"
+                    class="shrink-0 rounded-lg border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-brand-light hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700"
+                >
+                    Ganti Tema
+                </button>
+            </div>
+
+            <form action="#" method="get" class="space-y-6">
+
+                <!-- Nama -->
+                <div>
+                    <label for="nama" class="mb-2 block text-sm font-semibold text-ink dark:text-slate-200">
+                        Nama Lengkap
+                    </label>
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                        class="w-full rounded-lg border-slate-300 bg-white px-4 py-3 text-slate-800 placeholder:text-slate-400 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand dark:border-slate-600 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-500"
+                    >
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <label for="email" class="mb-2 block text-sm font-semibold text-ink dark:text-slate-200">
+                        Alamat Email
+                    </label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="contoh@email.com"
+                        required
+                        class="w-full rounded-lg border-slate-300 bg-white px-4 py-3 text-slate-800 placeholder:text-slate-400 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand invalid:border-red-500 invalid:text-red-700 invalid:focus-visible:ring-red-500 dark:border-slate-600 dark:bg-slate-800 dark:text-white dark:invalid:border-red-400 dark:invalid:text-red-300"
+                    >
+                    <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+                        Gunakan alamat email aktif dengan format yang benar.
+                    </p>
+                </div>
+
+                <!-- Pilihan Kelas -->
+                <div>
+                    <label for="kelas" class="mb-2 block text-sm font-semibold text-ink dark:text-slate-200">
+                        Pilihan Kelas
+                    </label>
+                    <select
+                        id="kelas"
+                        name="kelas"
+                        required
+                        class="w-full rounded-lg border-slate-300 bg-white px-4 py-3 text-slate-800 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand dark:border-slate-600 dark:bg-slate-800 dark:text-white"
+                    >
+                        <option value="">-- Pilih kelas --</option>
+                        <option value="html">HTML Dasar</option>
+                        <option value="css">CSS Dasar</option>
+                        <option value="tailwind">Tailwind CSS</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="react">React</option>
+                        <option value="uiux" disabled>UI/UX Design (Kuota Penuh)</option>
+                    </select>
+                    <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+                        Pilihan UI/UX Design tidak tersedia karena kuota telah penuh.
+                    </p>
+                </div>
+
+                <!-- Persetujuan -->
+                <div class="rounded-lg bg-brand-light p-4 dark:bg-slate-800">
+                    <label class="flex cursor-pointer items-start gap-3 text-sm text-slate-700 dark:text-slate-200">
+                        <input
+                            type="checkbox"
+                            name="persetujuan"
+                            required
+                            class="mt-1 rounded border-slate-300 text-brand focus-visible:ring-2 focus-visible:ring-brand"
+                        >
+                        <span>
+                            Saya menyetujui syarat dan ketentuan pendaftaran serta bersedia mengikuti kelas yang dipilih.
+                        </span>
+                    </label>
+                </div>
+
+                <!-- Tombol -->
+                <button
+                    type="submit"
+                    class="w-full rounded-lg bg-brand px-6 py-3 font-semibold text-white shadow-md transition hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                    Daftar Sekarang
+                </button>
+
+            </form>
+
+            <p class="mt-8 text-center text-xs text-slate-500 dark:text-slate-400">
+                &copy; 2026 UNAMA Batch 2. Semua hak dilindungi.
+            </p>
+
+        </section>
+    </main>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+
+        themeToggle.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Aisyah Putri",
+    "email": "aisyah@example.com",
+    "category": "Teman"
+  },
+  {
+    "id": 2,
+    "name": "Budi Santoso",
+    "email": "budi@example.com",
+    "category": "Keluarga"
+  },
+  {
+    "id": 3,
+    "name": "Citra Lestari",
+    "email": "citra@example.com",
+    "category": "Kerja"
+  }
+]

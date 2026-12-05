@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Workshop Kampus</title>
+</head>
+<body>
+
+    <header>
+        <h1>Workshop Kampus</h1>
+        <p>Belajar keterampilan digital bersama!</p>
+    </header>
+
+    <nav>
+        <a href="#informasi">Informasi</a> |
+        <a href="#jadwal">Jadwal</a> |
+        <a href="#media">Media</a> |
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <main>
+        <section id="informasi">
+            <h2>Informasi Workshop</h2>
+            <p>Workshop ini ditujukan bagi mahasiswa yang ingin mengembangkan keterampilan di bidang teknologi.</p>
+            <p><strong>Tempat:</strong> Aula Kampus</p>
+            <p><strong>Biaya:</strong> Gratis</p>
+        </section>
+
+        <section id="jadwal">
+            <h2>Jadwal Workshop</h2>
+
+            <table border="1">
+                <caption>Jadwal Kegiatan Workshop Kampus</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Waktu</th>
+                        <th scope="col">Materi</th>
+                        <th scope="col">Pemateri</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>08.00 - 09.00</td>
+                        <td>Pengenalan HTML</td>
+                        <td>Pemateri 1</td>
+                    </tr>
+                    <tr>
+                        <td>09.00 - 10.00</td>
+                        <td>Dasar CSS</td>
+                        <td>Pemateri 2</td>
+                    </tr>
+                    <tr>
+                        <td>10.00 - 11.00</td>
+                        <td>Praktik Membuat Website</td>
+                        <td>Pemateri 3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="media">
+            <h2>Media Workshop</h2>
+            <p>Audio dan video pengenalan workshop akan ditampilkan di sini.</p>
+
+            <!-- Audio workshop -->
+            <audio controls>
+                <source src="assets/audio.mp4" type="audio/mp4">
+                Browser tidak mendukung pemutar audio.
+            </audio>
+
+            <br><br>
+
+            <!-- Video workshop -->
+            <video controls width="400">
+                <source src="assets/video.mp4" type="video/mp4">
+                Browser tidak mendukung pemutar video.
+            </video>
+        </section>
+
+        <section id="pendaftaran">
+            <h2>Formulir Pendaftaran</h2>
+
+            <form action="terima-kasih.html" method="GET">
+                <p>
+                    <label for="nama">Nama Lengkap:</label><br>
+                    <input type="text" id="nama" name="nama" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="kelas">Pilih Kelas:</label><br>
+                    <select id="kelas" name="kelas" required>
+                        <option value="">-- Pilih Kelas --</option>
+                        <option value="html">HTML Dasar</option>
+                        <option value="css">CSS Dasar</option>
+                        <option value="website">Pembuatan Website</option>
+                    </select>
+                </p>
+
+                <p>Tipe Peserta:</p>
+                <input type="radio" id="mahasiswa" name="tipe_peserta" value="mahasiswa" required>
+                <label for="mahasiswa">Mahasiswa</label><br>
+
+                <input type="radio" id="umum" name="tipe_peserta" value="umum">
+                <label for="umum">Umum</label>
+
+                <p>
+                    <input type="checkbox" id="persetujuan" name="persetujuan" value="setuju" required>
+                    <label for="persetujuan">Saya menyetujui ketentuan pendaftaran.</label>
+                </p>
+
+                <button type="submit">Daftar Sekarang</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Workshop Kampus</p>
+    </footer>
+
+</body>
+</html>
