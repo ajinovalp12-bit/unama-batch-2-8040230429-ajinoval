@@ -8,7 +8,7 @@
 
 ---
 
-## Materi 01 â€” HTML Dasar
+## Materi 01 - HTML Dasar
 
 **Proyek:** Profil Mahasiswa
 
@@ -20,7 +20,7 @@
 
 Buka file `materi-01/index.html` melalui browser.
 
-### Pengujian Materi 01 â€” HTML Dasar
+### Pengujian Materi 01 - HTML Dasar
 
 | No. | Skenario pengujian | Hasil aktual |
 |---|---|---|
@@ -33,13 +33,13 @@ Buka file `materi-01/index.html` melalui browser.
 
 ---
 
-## Materi 02 â€” HTML Semantik dan Form
+## Materi 02 - HTML Semantik dan Form
 
 **Cara menjalankan:**
 
 Buka file `materi-02/index.html` melalui browser.
 
-### Pengujian Materi 02 â€” HTML Semantik dan Form
+### Pengujian Materi 02 - HTML Semantik dan Form
 
 | No. | Skenario pengujian | Hasil aktual |
 |---|---|---|
@@ -56,7 +56,7 @@ Buka file `materi-02/index.html` melalui browser.
 
 ---
 
-## Materi 03 â€” CSS Dasar
+## Materi 03 - CSS Dasar
 
 **Proyek:** Kartu Profil Mentor
 
@@ -69,7 +69,7 @@ Buka file `materi-02/index.html` melalui browser.
 
 Buka file `materi-03/index.html` melalui browser.
 
-### Pengujian Materi 03 â€” CSS Dasar
+### Pengujian Materi 03 - CSS Dasar
 
 | No. | Langkah | Hasil yang Diharapkan | Hasil Aktual |
 |---|---|---|---|
@@ -81,7 +81,7 @@ Buka file `materi-03/index.html` melalui browser.
 
 ---
 
-## Materi 04 â€” CSS Layout dan Responsif
+## Materi 04 - CSS Layout dan Responsif
 
 **Proyek:** Galeri Proyek Mahasiswa
 
@@ -94,7 +94,7 @@ Buka file `materi-03/index.html` melalui browser.
 
 Buka file `materi-04/index.html` melalui browser.
 
-### Pengujian Materi 04 â€” CSS Layout dan Responsif
+### Pengujian Materi 04 - CSS Layout dan Responsif
 
 | No. | Skenario pengujian | Hasil aktual |
 |---|---|---|
@@ -106,7 +106,7 @@ Buka file `materi-04/index.html` melalui browser.
 
 **Bukti pengujian:** [Lihat screenshot Materi 04](materi-04/bukti/tampilan.png)
 
-## Materi 05 â€” Tailwind CSS Dasar
+## Materi 05 - Tailwind CSS Dasar
 
 **Proyek:** Katalog Kelas
 
@@ -136,7 +136,7 @@ npm start
 
 Buka file `src/index.html` melalui browser setelah proses build Tailwind berjalan.
 
-### Pengujian Materi 05 â€” Tailwind CSS Dasar
+### Pengujian Materi 05 - Tailwind CSS Dasar
 
 | No. | Skenario pengujian | Hasil aktual |
 |---|---|---|
@@ -150,7 +150,7 @@ Buka file `src/index.html` melalui browser setelah proses build Tailwind berjala
 
 ---
 
-## Materi 06 â€” Tailwind CSS Lanjutan
+## Materi 06 - Tailwind CSS Lanjutan
 
 **Proyek:** Form Pendaftaran Bertema Terang dan Gelap
 
@@ -182,7 +182,7 @@ npm start
 
 Buka file `src/index.html` melalui browser setelah proses build Tailwind berjalan.
 
-### Pengujian Materi 06 â€” Tailwind CSS Lanjutan
+### Pengujian Materi 06 - Tailwind CSS Lanjutan
 
 | No. | Skenario pengujian | Hasil aktual |
 |---|---|---|
@@ -194,7 +194,7 @@ Buka file `src/index.html` melalui browser setelah proses build Tailwind berjala
 
 **Bukti tampilan:** [Lihat screenshot Materi 06](materi-06/bukti/tampilan.png)
 
-## Materi 07 â€” JavaScript Dasar
+## Materi 07 - JavaScript Dasar
 
 **Proyek:** Program Kasir Kantin
 
@@ -240,7 +240,7 @@ node src/kasir.js
 ### Bukti Pengujian
 [Lihat output pengujian Materi 07](materi-07/bukti/output.txt)
 
-## Materi 08 â€” Function, Scope, Hoisting, Closure, dan This
+## Materi 08 - Function, Scope, Hoisting, Closure, dan This
 
 **Proyek:** Penghitung Tiket Workshop
 
@@ -286,7 +286,7 @@ node src/tiket.js
 ### Bukti Pengujian
 [Lihat output pengujian Materi 08](materi-08/bukti/output.txt)
 
-## Materi 09 â€” Prototype dan OOP
+## Materi 09 - Prototype dan OOP
 
 **Proyek:** Sistem Peminjaman Buku
 
@@ -333,7 +333,7 @@ node src/perpustakaan.js
 ### Bukti Pengujian
 [Lihat output pengujian Materi 09](materi-09/bukti/output.txt)
 
-## Materi 10 â€” JavaScript Asynchronous
+## Materi 10 - JavaScript Asynchronous
 
 **Proyek:** Pencarian Pengguna
 
@@ -385,7 +385,7 @@ node src/pengguna.js 1 reject
 
 **Bukti Pengujian:** [Lihat output pengujian Materi 10](materi-10/bukti/output.txt)
 
-## Materi 11 â€” DOM dan Event
+## Materi 11 - DOM dan Event
 
 **Proyek:** Checklist Persiapan Workshop
 
@@ -429,7 +429,7 @@ Buka file `index.html` menggunakan browser.
 
 **Bukti Tampilan:** [Lihat screenshot Materi 11](materi-11/bukti/tampilan.png)
 
-## Materi 12 â€” React Dasar dan Lifecycle
+## Materi 12 - React Dasar dan Lifecycle
 
 **Proyek:** Panel Sesi Belajar
 
@@ -486,7 +486,7 @@ Buka alamat lokal yang ditampilkan oleh Vite di terminal.
 
 **Bukti Tampilan:** [Lihat screenshot Materi 12](materi-12/bukti/tampilan.png)
 
-## Materi 13 â€” React Hooks dan Rendering
+## Materi 13 - React Hooks dan Rendering
 
 **Proyek:** Panel Pengelola Tugas Belajar
 
